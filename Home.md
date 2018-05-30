@@ -1,3 +1,5 @@
+Demo: http://species.dev.eaudeweb.ro (deployed on Rancher EDW)
+
 Planning tool: https://waffle.io/eaudeweb/percolator
 
 Test instance: http://rancher-lb.edw.ro:8090
